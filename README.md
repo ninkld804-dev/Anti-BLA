@@ -137,3 +137,9 @@ Fixtures are synthetic and created inside the tests; no BLA files are included i
 - This repository's own `signatures.json`, tests and README contain trap strings by design, so
   scanning the Anti-BLA repo itself reports findings.
 - Signature text and scanned artifacts are untrusted data; Anti-BLA never executes them.
+
+## AI agent skill
+
+An English skill for AI coding agents lives at [`.claude/skills/anti-bla/SKILL.md`](.claude/skills/anti-bla/SKILL.md).
+Claude Code loads it automatically in this repository; other agents can be pointed at the file.
+It tells the agent to brief, scan and sanitize untrusted artifacts first, and how to react to each trap category.
