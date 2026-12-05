@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antibla"
+version = "0.1.0"
+description = "Defensive scanner/sanitizer for text traps aimed at LLM agents (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "MIT" }
+
+[project.scripts]
+antibla = "antibla.cli:main"
+
+[tool.setuptools]
+packages = ["antibla"]
+
+[tool.setuptools.package-data]
+antibla = ["signatures.json"]
